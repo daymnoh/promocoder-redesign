@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171E2F">
+<title>ПромоКодер — виртуальные карты со скидкой по промокоду</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<div class="scroll-bar" id="bar"></div>
+<header id="hdr"><div class="wrap"><nav class="nav">
+<a href="index.html" class="logo">промо<b>код</b>ер</a>
+<ul class="menu" id="menu">
+<li><a href="index.html" style="background:#EDEFF3">Каталог</a></li><li><a href="providers.html">Все провайдеры</a></li><li><a href="#">eSIM</a></li><li><a href="#">Оплата сервисов</a></li><li><a href="#" class="soon">Отели<small>скоро</small></a></li><li><a href="#">Блог</a></li><li><a href="#contacts">Контакты</a></li>
+</ul><button class="burger" id="burger" aria-label="Меню">☰</button></nav></div></header>
+
+<main class="wrap">
+<div class="view on" id="v-home">
+  <div class="hero2">
+    <div class="h-left">
+      <span class="eyebrow">Промокоды обновлены 12 ноября 2026</span>
+      <h1>Виртуальные карты <span class="hl">со скидкой</span> до 35%</h1>
+      <p class="lead">Каталог из 33 провайдеров и 537 зарубежных сервисов. Найдите сервис, сравните карты и оформите по промокоду ПромоКодера.</p>
+      <form class="big-search" id="hs"><input id="hq" placeholder="Какой сервис нужно оплатить?" aria-label="Поиск"><button class="btn acc" type="submit">Найти</button></form>
+      <div class="quick" id="quick"></div>
+    </div>
+    <div class="h-right" id="hdeals"></div>
+  </div>
+  <div class="kpis"><div><b data-count="33">0</b><span>провайдера карт</span></div><div><b data-count="537">0</b><span>сервисов в каталоге</span></div><div><b data-count="95">0</b><span>стран</span></div><div><b data-count="9">0</b><span>промокодов</span></div></div>
+  <div class="ticker" aria-label="Провайдеры в каталоге"><div class="ticker-in" id="ticker"></div></div>
+
+  <section>
+    <div class="sec-head"><h2>Скидки по промокодам</h2><p>Код вводится при оформлении карты и снижает стоимость выпуска. Проверьте, что скидка отразилась в итоговой сумме.</p></div>
+    <div class="deals" id="deals"></div>
+  </section>
+
+  <section id="rating">
+    <div class="sec-head"><h2>Рейтинг провайдеров</h2><p>33 сервиса виртуальных карт. Бренды с промокодом ПромоКодера отмечены жёлтым.</p></div>
+    <div class="strips" id="st-home"></div>
+    <div class="expand"><button class="btn ghost" id="more">Показать ещё 25 <span class="arr">↓</span></button><a href="providers.html" class="btn ghost">Открыть весь рейтинг <span class="arr">→</span></a></div>
+  </section>
+
+  <section id="catalog">
+    <div class="sec-head"><h2>Что можно оплатить</h2><p>537 сервисов. У каждого своя подборка совместимых карт.</p></div>
+    <div class="toolbar"><label class="search"><span>🔍</span><input id="q" type="search" placeholder="Поиск сервиса" aria-label="Поиск сервиса"></label>
+    <div class="chips" id="chips"><button class="chip-btn on" data-f="all">Все</button><button class="chip-btn" data-f="ai">ИИ</button><button class="chip-btn" data-f="media">Медиа</button><button class="chip-btn" data-f="travel">Путешествия</button><button class="chip-btn" data-f="work">Работа</button></div></div>
+    <div class="grid-svc" id="svc"></div><div class="empty" id="empty">Ничего не нашлось.</div>
+    <nav class="pager"><a class="on" href="#">1</a><a href="#">2</a><a href="#">3</a><a href="#">…</a><a href="#">27</a></nav>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Карты по странам</h2><p>Перед заказом проверьте BIN, валюту и ограничения продавца.</p></div>
+    <div class="countries" id="countries-list"></div>
+  </section>
+
+  <section><div class="method">
+    <div><span class="eyebrow">Методология</span><h2>Откуда берутся данные</h2><p>Совместимость берём из записей самих провайдеров, требования к оплате сверяем с официальными источниками.</p></div>
+    <div class="mlist"><div class="mitem"><b data-count="537">0</b><p>страниц сервисов, совместимость только из записи провайдера</p></div><div class="mitem"><b data-count="10">0</b><p>приоритетных страниц с официальными требованиями и датой проверки</p></div><div class="mitem"><b data-count="372">0</b><p>страницы со ссылкой на официальный сайт сервиса</p></div></div>
+  </div></section>
+</div>
+
+
+</main>
+
+<footer id="contacts"><div class="wrap">
+<div class="foot">
+<div><a href="index.html" class="logo">промо<b>код</b>ер</a><p class="about">Каталог виртуальных карт, eSIM и способов оплаты зарубежных сервисов с промокодами.</p><a href="#" class="btn">Написать редакции</a></div>
+<div><h5>Разделы</h5><ul><li><a href="index.html">Виртуальные карты</a></li><li><a href="providers.html">Провайдеры</a></li><li><a href="#">eSIM</a></li><li><a href="#">Оплата сервисов</a></li><li><a href="#">Блог</a></li></ul></div>
+<div><h5>О проекте</h5><ul><li><a href="#">О ПромоКодере</a></li><li><a href="#">Редакционная политика</a></li><li><a href="#">Проверка фактов</a></li><li><a href="#">Исправления</a></li><li><a href="#">Методология</a></li><li><a href="#">Конфиденциальность</a></li><li><a href="#">Условия</a></li></ul></div>
+<div class="fix"><h5>Нашли неточность?</h5><p>Сообщите редакции, мы проверим и исправим данные.</p><a href="#" class="btn ghost">Написать <span class="arr">→</span></a></div>
+</div>
+<div class="legal"><span>© 2026 ПромоКодер</span><p>Рейтинги носят информационный характер. Итоговые цены и условия уточняйте у провайдера. ПромоКодер не является эмитентом карт и может получать партнёрское вознаграждение.</p></div>
+</div></footer>
+<button class="totop" id="totop" aria-label="Наверх">↑</button>
+<div class="toast" id="toast">Промокод скопирован</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
